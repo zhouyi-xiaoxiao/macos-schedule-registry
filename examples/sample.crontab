@@ -1,0 +1,4 @@
+# Synthetic crontab fixture
+*/15 * * * * /usr/bin/true --quarter-hour
+0 8 * * 1-5 /usr/bin/true --weekday
+@daily /usr/bin/true --daily

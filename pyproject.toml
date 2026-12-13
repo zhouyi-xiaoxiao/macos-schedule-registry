@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+[project]
+name = "macos-schedule-registry"
+version = "0.1.0"
+description = "Read-only launchd and crontab schedule auditor and registry renderer"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {file = "LICENSE"}
+authors = [{name = "Zhouyi Xiaoxiao"}]
+[project.scripts]
+sched-registry = "macos_schedule_registry.cli:main"
+[tool.setuptools.packages.find]
+where = ["src"]

@@ -1,0 +1,9 @@
+# macos-schedule-registry
+
+Purpose: inspect macOS launchd property lists and crontab text without changing the machine.
+
+Entry points: `parse_plist`, `parse_plist_dir`, `parse_crontab`, `analyze`, `render_markdown`, `render_json`, and `diff_snapshots`.
+
+CLI: `sched-registry scan`, `sched-registry lint`, `sched-registry diff`, and `sched-registry demo`.
+
+Runtime: Python 3.9+ standard library only.

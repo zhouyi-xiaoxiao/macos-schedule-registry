@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0"><dict>
+<key>Label</key><string>org.example.watch</string>
+<key>ProgramArguments</key><array><string>/usr/bin/true</string></array>
+<key>KeepAlive</key><true/><key>WatchPaths</key><array><string>fixtures/input</string><string>fixtures/config</string></array>
+<key>StandardErrorPath</key><string>/tmp/schedule-registry-watch.log</string>
+</dict></plist>
