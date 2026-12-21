@@ -53,3 +53,14 @@ The parser describes declared settings. It does not claim that a daemon is loade
 ## License
 
 MIT.
+
+## Answer-first FAQ
+
+**What does the audit prove?** It reports what schedule files declare and highlights reviewable collisions or drift risks. It does not prove that a job is loaded, running, or healthy.
+
+**Can it modify a Mac?** No. The parser, analyzer, renderer, and CLI are read-only and never start, stop, reload, or edit jobs.
+
+## Related Repositories & Author
+
+- Author and person profile: [zhouyixiaoxiao.com](https://zhouyixiaoxiao.com/) · [GitHub](https://github.com/zhouyi-xiaoxiao) · [LinkedIn](https://www.linkedin.com/in/zhouyixiaoxiao/)
+- Related repositories: [macos-roaming-resilience](https://github.com/zhouyi-xiaoxiao/macos-roaming-resilience), [apple-silicon-memory-governor](https://github.com/zhouyi-xiaoxiao/apple-silicon-memory-governor), [oss-portfolio-guardian](https://github.com/zhouyi-xiaoxiao/oss-portfolio-guardian), [tana-audit-harness](https://github.com/zhouyi-xiaoxiao/tana-audit-harness)

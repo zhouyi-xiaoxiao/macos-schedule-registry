@@ -1,11 +1,25 @@
 cff-version: 1.2.0
 title: "macos-schedule-registry"
-version: 0.1.0
+message: "If this software supports your work, please cite it."
 type: software
-abstract: "A read-only launchd and crontab schedule auditor, collision detector, and registry renderer."
+abstract: "A read-only, standard-library-only Python auditor that parses macOS launchd property lists and crontab entries, renders searchable registries, detects collisions and drift risks, and compares saved snapshots."
 authors:
-  - family-names: Xiaoxiao
-    given-names: Zhouyi
+  - family-names: Zhouyi
+    given-names: Xiaoxiao
+    affiliation: University of Bristol
+    website: https://zhouyixiaoxiao.com/
+version: 0.1.0
 date-released: 2026-12-13
 license: MIT
-repository-code: "https://example.invalid/macos-schedule-registry"
+repository-code: "https://github.com/zhouyi-xiaoxiao/macos-schedule-registry"
+url: "https://github.com/zhouyi-xiaoxiao/macos-schedule-registry"
+keywords:
+  - macOS
+  - launchd
+  - crontab
+  - schedule audit
+  - registry
+  - collision detection
+  - drift analysis
+  - read-only
+  - Python

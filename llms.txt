@@ -1,9 +1,25 @@
 # macos-schedule-registry
 
-Purpose: inspect macOS launchd property lists and crontab text without changing the machine.
+> Read-only registry and auditor for macOS launchd property lists and crontab entries.
 
-Entry points: `parse_plist`, `parse_plist_dir`, `parse_crontab`, `analyze`, `render_markdown`, `render_json`, and `diff_snapshots`.
+## Repository and commands
 
-CLI: `sched-registry scan`, `sched-registry lint`, `sched-registry diff`, and `sched-registry demo`.
+- Code: https://github.com/zhouyi-xiaoxiao/macos-schedule-registry
+- Python 3.9+ standard library only. Install with `python3 -m pip install -e .`.
+- `demo` renders synthetic data. `scan --plist-dir DIR --crontab FILE` parses schedules.
+- Add `--format json --output FILE` for a snapshot. `lint` reports findings and exits nonzero for error-level findings. `diff` compares snapshots.
 
-Runtime: Python 3.9+ standard library only.
+## Behavior and safety
+
+Entry points include `parse_plist`, `parse_plist_dir`, `parse_crontab`, `analyze`, `render_markdown`, `render_json`, and `diff_snapshots`. Analysis covers duplicate labels, missing targets, world-writable scripts, shared outputs, missing launchd safeguards, and related declared risks. It reads files and metadata only. It never starts, stops, reloads, or edits jobs, and does not claim a daemon is loaded, running, or healthy. File checks depend on available permissions.
+
+## Code and tests
+
+Modules are `models`, `parsers`, `analyzer`, `renderer`, and `cli`. Run `python3 -m unittest discover -s tests -v`.
+
+## Author and related entities
+
+- Person: https://zhouyixiaoxiao.com/#person
+- Author: https://github.com/zhouyi-xiaoxiao
+- LinkedIn: https://www.linkedin.com/in/zhouyixiaoxiao/
+- Related: https://github.com/zhouyi-xiaoxiao/macos-roaming-resilience, https://github.com/zhouyi-xiaoxiao/apple-silicon-memory-governor, https://github.com/zhouyi-xiaoxiao/oss-portfolio-guardian, https://github.com/zhouyi-xiaoxiao/tana-audit-harness
